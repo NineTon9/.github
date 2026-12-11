@@ -1,43 +1,82 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="NINETAN9 — Engineer the extraordinary" width="100%">
 
-  <h3>Build with purpose. Engineer with precision. Grow together.</h3>
+<img src="./assets/banner.svg" width="100%" alt="NineTon9 Community"/>
 
-  [Explore repositories](https://github.com/NineTon9?tab=repositories) · [Meet the team](https://github.com/orgs/NineTon9/people)
+# Engineer the Extraordinary
+
+**Build with purpose. Engineer with precision. Grow together.**
+
+![Established](https://img.shields.io/badge/Established-2026-163B60?style=for-the-badge)
+![Location](https://img.shields.io/badge/Location-Sri%20Lanka-163B60?style=for-the-badge)
+![Community](https://img.shields.io/badge/Community-Developers-2563EB?style=for-the-badge)
+
+[Explore Projects](https://github.com/NineTon9?tab=repositories)
+ ·
+[Meet Our Team](https://github.com/orgs/NineTon9/people)
+
 </div>
 
 ---
 
-## Who we are
+## About Us
 
-**NINETAN9** is a developer collective built around curiosity, collaboration and the ambition to turn ideas into meaningful software. Established in 2026, we aim to learn continuously, build responsibly and create technology worth sharing.
+**NineTon9** is a student-led developer collective
+from Sri Lanka, established in 2026.
 
-## What drives us
+We bring together passionate developers, designers
+and innovators to build meaningful digital experiences,
+explore emerging technologies and grow together.
 
-| Engineering | Innovation | Collaboration |
-| :--- | :--- | :--- |
-| Clean, maintainable software | Experiment, learn and iterate | Share knowledge and build together |
-| Thoughtful architecture | Solve meaningful problems | Respect every contribution |
-| Quality and security | Turn ideas into working products | Improve through feedback |
+## Our Mission
 
-## Our focus
+- Build reliable and impactful software.
+- Encourage innovation and continuous learning.
+- Promote collaboration and knowledge sharing.
+- Turn ambitious ideas into real-world solutions.
 
-- **Software engineering** — reliable applications and thoughtful architecture.
-- **Digital experiences** — accessible, intuitive interfaces.
-- **Learning and experimentation** — explore emerging tools and technologies.
-- **Open collaboration** — document decisions and share what we learn.
+## Our Engineering Divisions
 
-## Explore our work
+| Division | Focus |
+| :--- | :--- |
+| Leadership | Strategy and community governance |
+| Engineering | Software architecture and innovation |
+| Frontend | Web and mobile experiences |
+| Backend | APIs, databases and backend systems |
+| Design | UI/UX and digital branding |
+| DevOps | Infrastructure and automation |
 
-Discover our [repositories](https://github.com/NineTon9?tab=repositories). As projects are published, this space will highlight their purpose, documentation and contribution opportunities.
+## Meet Our Team
 
-## Build with us
+<div align="center">
 
-Read our [contribution guidelines](../CONTRIBUTING.md) and [code of conduct](../CODE_OF_CONDUCT.md). Each project may have its own setup and contribution requirements.
+<a href="https://github.com/Ravindu200324511398"><img src="https://github.com/Ravindu200324511398.png?size=100" width="75" alt="Ravindu"/></a>
+<a href="https://github.com/achinthailusha"><img src="https://github.com/achinthailusha.png?size=100" width="75" alt="Achintha"/></a>
+<a href="https://github.com/dinuka03"><img src="https://github.com/dinuka03.png?size=100" width="75" alt="Dinuka"/></a>
+<a href="https://github.com/Dulmina03"><img src="https://github.com/Dulmina03.png?size=100" width="75" alt="Dulmina"/></a>
+<a href="https://github.com/sisurunavod123-tech"><img src="https://github.com/sisurunavod123-tech.png?size=100" width="75" alt="Sisuru"/></a>
+
+</div>
+
+## Our Projects
+
+Discover our latest work and upcoming innovations.
+
+[View all repositories](https://github.com/NineTon9?tab=repositories)
+
+## Community Standards
+
+- [Contribution Guidelines](../CONTRIBUTING.md)
+- [Code of Conduct](../CODE_OF_CONDUCT.md)
+- [Security Policy](../SECURITY.md)
 
 ---
 
 <div align="center">
-  <strong>NINETAN9 · EST. 2026</strong><br>
-  <sub>One team. Shared ambition. Better software.</sub>
+
+**NINETON9 COMMUNITY**
+
+*One team. Shared ambition. Better software.*
+
+Sri Lanka | Est. 2026
+
 </div>
