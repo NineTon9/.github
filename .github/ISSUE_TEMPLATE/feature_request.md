@@ -1,12 +1,14 @@
 ---
-name: Feature request
-about: Propose an improvement
+name: Feature Request
+about: Suggest a new feature or improvement
+title: "[FEATURE] "
+labels: enhancement
 ---
 
 ## Problem
 
-## Proposed solution
+## Proposed Solution
 
-## Alternatives
+## Expected Benefits
 
-## Acceptance criteria
+## Additional Context

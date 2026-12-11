@@ -1,14 +1,24 @@
 ---
-name: Bug report
-about: Report unexpected behavior
+name: Bug Report
+about: Report a bug or unexpected behavior
+title: "[BUG] "
+labels: bug
 ---
 
 ## Description
 
-## Steps to reproduce
+## Steps to Reproduce
+1.
+2.
+3.
 
-## Expected behavior
+## Expected Behavior
 
-## Actual behavior
+## Actual Behavior
+
+## Screenshots
 
 ## Environment
+- OS:
+- Browser:
+- Version:

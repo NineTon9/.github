@@ -1,10 +1,23 @@
-## Summary
+## Description
 
-## Changes
+## Type of Change
+
+- [ ] Bug fix
+- [ ] New feature
+- [ ] Documentation
+- [ ] Refactoring
+- [ ] Security improvement
+
+## Related Issue
 
 ## Testing
 
 ## Checklist
-- [ ] Tests or manual checks completed
-- [ ] Documentation updated where needed
-- [ ] No secrets or personal data included
+
+- [ ] Code has been reviewed
+- [ ] Tests pass
+- [ ] Documentation updated
+- [ ] No sensitive information included
+- [ ] Coding standards followed
+
+## Screenshots (if applicable)
