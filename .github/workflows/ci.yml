@@ -1,0 +1,34 @@
+name: NineTon9 CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate Repository
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate community files
+        run: |
+          test -s README.md
+          test -s profile/README.md
+          test -s CONTRIBUTING.md
+          test -s CODE_OF_CONDUCT.md
+          test -s SECURITY.md
+
+      - name: Check Git whitespace
+        run: git diff-tree --check HEAD
+
+      - name: Validation completed
+        run: echo "NineTon9 validation passed"
