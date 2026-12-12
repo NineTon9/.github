@@ -1,73 +1,89 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="NineTon9 Community"/>
+<img src="./assets/banner.svg" width="100%" alt="NineTon9 — Engineer the Extraordinary" />
 
-# Engineer the Extraordinary
+# NineTon9 Community
+
+### Engineer the Extraordinary.
 
 **Build with purpose. Engineer with precision. Grow together.**
 
-![Established](https://img.shields.io/badge/Established-2026-163B60?style=for-the-badge)
-![Location](https://img.shields.io/badge/Location-Sri%20Lanka-163B60?style=for-the-badge)
-![Community](https://img.shields.io/badge/Community-Developers-2563EB?style=for-the-badge)
-
-[Explore Projects](https://github.com/NineTon9?tab=repositories)
- ·
-[Meet Our Team](https://github.com/orgs/NineTon9/people)
+[Official website](https://nineton9-web.vercel.app) · [GitHub organization](https://github.com/NineTon9) · [Community discussions](https://github.com/NineTon9/community/discussions)
 
 </div>
 
 ---
 
-## About Us
+## Welcome
 
-**NineTon9** is a student-led developer collective
-from Sri Lanka, established in 2026.
+NineTon9 is a student-led developer collective from Sri Lanka, established in 2026. We bring developers, designers, and innovators together to build meaningful digital experiences, explore emerging technology, share knowledge, and grow through collaboration.
 
-We bring together passionate developers, designers
-and innovators to build meaningful digital experiences,
-explore emerging technologies and grow together.
+Our work is grounded in the **NT9** identity: premium metallic blue, silver, and dark navy — a visual language for clarity, craft, and forward motion.
 
-## Our Mission
+## Mission
 
-- Build reliable and impactful software.
-- Encourage innovation and continuous learning.
-- Promote collaboration and knowledge sharing.
-- Turn ambitious ideas into real-world solutions.
+We create a generous engineering community where ambitious ideas become reliable, maintainable software. We learn in public, document what we discover, and make collaboration accessible to developers at every stage.
 
-## Our Engineering Divisions
+## Vision
+
+To grow a trusted, open community that equips the next generation of builders to engineer technology with imagination, discipline, and lasting impact.
+
+## Engineering divisions
 
 | Division | Focus |
 | :--- | :--- |
-| Leadership | Strategy and community governance |
-| Engineering | Software architecture and innovation |
-| Frontend | Web and mobile experiences |
-| Backend | APIs, databases and backend systems |
-| Design | UI/UX and digital branding |
-| DevOps | Infrastructure and automation |
+| **Leadership** | Strategy and community governance |
+| **Engineering** | Software architecture and engineering practice |
+| **Frontend** | Web and mobile user experiences |
+| **Backend** | APIs, data, and server-side systems |
+| **Design** | User experience, interface design, and digital branding |
+| **DevOps** | Infrastructure, delivery, and automation |
 
-## Meet Our Team
+These are shared areas of practice, not claims about individual member roles.
 
-<div align="center">
+## Our team
 
-<a href="https://github.com/Ravindu200324511398"><img src="https://github.com/Ravindu200324511398.png?size=100" width="75" alt="Ravindu"/></a>
-<a href="https://github.com/achinthailusha"><img src="https://github.com/achinthailusha.png?size=100" width="75" alt="Achintha"/></a>
-<a href="https://github.com/dinuka03"><img src="https://github.com/dinuka03.png?size=100" width="75" alt="Dinuka"/></a>
-<a href="https://github.com/Dulmina03"><img src="https://github.com/Dulmina03.png?size=100" width="75" alt="Dulmina"/></a>
-<a href="https://github.com/sisurunavod123-tech"><img src="https://github.com/sisurunavod123-tech.png?size=100" width="75" alt="Sisuru"/></a>
+The five members in the published community roster participate across the six divisions:
 
-</div>
+| Member | GitHub |
+| :--- | :--- |
+| Achintha | [@achinthailusha](https://github.com/achinthailusha) |
+| Dinuka | [@dinuka03](https://github.com/dinuka03) |
+| Dulmina | [@Dulmina03](https://github.com/Dulmina03) |
+| Ravindu | [@Ravindu200324511398](https://github.com/Ravindu200324511398) |
+| Sisuru | [@sisurunavod123-tech](https://github.com/sisurunavod123-tech) |
 
-## Our Projects
+## Featured repositories
 
-Discover our latest work and upcoming innovations.
+These are the organization’s current public repositories, verified against the [NineTon9 repository list](https://github.com/orgs/NineTon9/repositories). Follow each repository’s own README for its current scope and status.
 
-[View all repositories](https://github.com/NineTon9?tab=repositories)
+| Repository | What it is |
+| :--- | :--- |
+| [nineton9-web](https://github.com/NineTon9/nineton9-web) | Official community website built with Next.js, TypeScript, and Tailwind CSS |
+| [community](https://github.com/NineTon9/community) | Community hub for discussions, onboarding, knowledge sharing, and collaboration |
+| [project-template](https://github.com/NineTon9/project-template) | Reusable software engineering project template |
+| [automation](https://github.com/NineTon9/automation) | Central reusable CI/CD workflows and engineering automation |
+| [.github](https://github.com/NineTon9/.github) | Organization profile and shared community policies |
 
-## Community Standards
+## Community and knowledge base
 
-- [Contribution Guidelines](../CONTRIBUTING.md)
-- [Code of Conduct](../CODE_OF_CONDUCT.md)
-- [Security Policy](../SECURITY.md)
+- [Browse or start a discussion](https://github.com/NineTon9/community/discussions)
+- [Start a new discussion](https://github.com/NineTon9/community/discussions/new/choose)
+- [Community documentation home](https://github.com/NineTon9/community/blob/main/docs/README.md)
+- [Knowledge base](https://github.com/NineTon9/community/tree/main/docs/knowledge-base)
+- [Engineering handbook](https://github.com/NineTon9/community/blob/main/docs/handbook/README.md)
+
+## Developer onboarding
+
+- [Getting started](https://github.com/NineTon9/community/blob/main/docs/onboarding/getting-started.md)
+- [Environment setup](https://github.com/NineTon9/community/blob/main/docs/onboarding/environment-setup.md)
+- [Git and GitHub workflow](https://github.com/NineTon9/community/blob/main/docs/onboarding/git-and-github.md)
+- [Team collaboration](https://github.com/NineTon9/community/blob/main/docs/onboarding/team-collaboration.md)
+- [Project template setup](https://github.com/NineTon9/project-template/blob/main/docs/SETUP.md)
+
+## Contributing
+
+Start with the organization’s [contribution guidelines](https://github.com/NineTon9/.github/blob/main/CONTRIBUTING.md). Please also read the [Code of Conduct](https://github.com/NineTon9/.github/blob/main/CODE_OF_CONDUCT.md) and [Security Policy](https://github.com/NineTon9/.github/blob/main/SECURITY.md). For repository-specific work, follow that repository’s own contribution and security documentation.
 
 ---
 
@@ -77,6 +93,8 @@ Discover our latest work and upcoming innovations.
 
 *One team. Shared ambition. Better software.*
 
-Sri Lanka | Est. 2026
+[Website](https://nineton9-web.vercel.app) · [Discussions](https://github.com/NineTon9/community/discussions) · [Repositories](https://github.com/NineTon9?tab=repositories)
+
+<sub>Sri Lanka · Est. 2026 · Engineer the Extraordinary.</sub>
 
 </div>

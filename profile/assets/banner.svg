@@ -1,1 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#123e69"/></linearGradient><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#e1f4ff"/><stop offset=".5" stop-color="#48b8ed"/><stop offset="1" stop-color="#a5c7df"/></linearGradient></defs><rect width="1200" height="300" rx="20" fill="url(#bg)"/><g fill="none" stroke="#48b8ed" opacity=".25"><path d="M0 55H180L250 125H340M0 245H180L250 175H340M1200 55H1020L950 125H860M1200 245H1020L950 175H860"/><circle cx="340" cy="125" r="5"/><circle cx="860" cy="175" r="5"/></g><g text-anchor="middle" font-family="Arial,sans-serif"><text x="600" y="66" font-size="17" letter-spacing="6" fill="#85cfff">DEVELOPER COLLECTIVE / EST. 2026</text><text x="600" y="161" font-size="86" font-weight="bold" letter-spacing="9" fill="url(#metal)">NINETAN9</text><text x="600" y="211" font-size="23" letter-spacing="4" fill="#e1f4ff">ENGINEER THE EXTRAORDINARY.</text></g><path d="M420 250H780" stroke="#48b8ed" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">NineTon9 — Engineer the Extraordinary</title>
+  <desc id="desc">A dark navy, metallic blue and silver NineTon9 community banner with an NT9 mark.</desc>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#102942"/>
+      <stop offset="1" stop-color="#173f68"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4fbff"/>
+      <stop offset="0.28" stop-color="#a9c7d9"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="0.72" stop-color="#6fa4c9"/>
+      <stop offset="1" stop-color="#d9e9f2"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8ed7ff"/>
+      <stop offset="1" stop-color="#2c8fd0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#8ed7ff" stroke-opacity="0.08"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020914" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="420" rx="28" fill="url(#navy)"/>
+  <rect width="1600" height="420" rx="28" fill="url(#grid)"/>
+  <path d="M0 80H270L360 170H510M0 340H270L360 250H510M1600 80H1330L1240 170H1090M1600 340H1330L1240 250H1090" fill="none" stroke="url(#blue)" stroke-opacity="0.34" stroke-width="2"/>
+  <circle cx="510" cy="170" r="6" fill="#8ed7ff"/>
+  <circle cx="1090" cy="250" r="6" fill="#8ed7ff"/>
+  <g filter="url(#shadow)">
+    <path d="M800 48L932 124V276L800 352L668 276V124Z" fill="#0b1d31" stroke="url(#metal)" stroke-width="4"/>
+    <path d="M725 150H875M800 150V270M725 150L800 270L875 150" fill="none" stroke="url(#metal)" stroke-linecap="round" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M752 270H848" stroke="url(#blue)" stroke-linecap="round" stroke-width="10"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="800" y="105" fill="#8ed7ff" font-size="18" font-weight="700" letter-spacing="8">DEVELOPER COLLECTIVE · EST. 2026</text>
+    <text x="800" y="390" fill="#e9f6ff" font-size="22" font-weight="700" letter-spacing="6">ENGINEER THE EXTRAORDINARY.</text>
+  </g>
+</svg>
