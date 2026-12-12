@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="NineTon9 — Engineer the Extraordinary" />
+<img src="https://raw.githubusercontent.com/NineTon9/.github/main/profile/assets/banner.svg" width="100%" alt="NineTon9 — Engineer the Extraordinary" />
 
 # NineTon9 Community
 
@@ -43,7 +43,7 @@ These are shared areas of practice, not claims about individual member roles.
 
 ## Our team
 
-The five members in the published community roster participate across the six divisions:
+The organization has six members. Five currently participate across all six divisions; team allocation for Trishan0 is pending an owner decision.
 
 | Member | GitHub |
 | :--- | :--- |
@@ -52,6 +52,7 @@ The five members in the published community roster participate across the six di
 | Dulmina | [@Dulmina03](https://github.com/Dulmina03) |
 | Ravindu | [@Ravindu200324511398](https://github.com/Ravindu200324511398) |
 | Sisuru | [@sisurunavod123-tech](https://github.com/sisurunavod123-tech) |
+| Trishan0 | [@Trishan0](https://github.com/Trishan0) |
 
 ## Featured repositories
 
