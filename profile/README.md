@@ -43,7 +43,7 @@ These are shared areas of practice, not claims about individual member roles.
 
 ## Our team
 
-The organization has six members. Five currently participate across all six divisions; team allocation for Trishan0 is pending an owner decision.
+The organization has seven members. Five currently participate across all six divisions; team allocation for Trishan0 and heshanrishmika is pending an owner decision.
 
 | Member | GitHub |
 | :--- | :--- |
@@ -53,6 +53,7 @@ The organization has six members. Five currently participate across all six divi
 | Ravindu | [@Ravindu200324511398](https://github.com/Ravindu200324511398) |
 | Sisuru | [@sisurunavod123-tech](https://github.com/sisurunavod123-tech) |
 | Trishan0 | [@Trishan0](https://github.com/Trishan0) |
+| heshanrishmika | [@heshanrishmika](https://github.com/heshanrishmika) |
 
 ## Featured repositories
 
